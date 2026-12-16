@@ -9,23 +9,31 @@ Una web propia (subdominio del VPS) para mostrar proyectos a clientes. Se abre e
 - No se compra equipo nuevo. Se usa el VPS existente (n8n ya corre ahí) con subdominios, Caddy/Traefik y HTTPS.
 - Base visual: panoramas 360 reales exportados del software de render, no imágenes generadas por IA (las IA cambian detalles y no coinciden entre zonas). La IA, si se usa, solo para retoque de luz y ambiente, con revisión humana.
 - Web PUBLICA: cualquiera entra con el Vision Pro y hace el recorrido. Pagina de administracion con clave solo para el equipo (subir imagenes, nombrar y ordenar zonas).
-- Render con D5 Render (Render Image > Panorama). Proyectos tipo mansion, muchas zonas.
+- Render con Lumion (modo 360 Panorama, proyección equirectangular, JPG). Proyectos tipo mansión, muchas zonas.
 - Menu flotante solo con nombres de zona.
 - Etiquetas de productos (KEF, luminarias) dentro de la imagen: al mirar y pellizcar muestran nombre, referencia y foto.
 - Mini panel de admin (confirmado por Juan) para subir panoramas, nombrar zonas y cargar datos de productos.
-- Al mirar un producto etiquetado sale una tarjeta pequena con un poco de su informacion (confirmado por Juan).
+- Cada producto lleva un punto visible: se mira, se pellizca y sale una tarjeta pequeña con su información. Solo mirar no basta, porque Safari del Vision Pro no le dice a la web a dónde mira la persona hasta que pellizca.
 - Subdominio tipo tour.schallerdesignlab.io.
+- El menú flotante queda siempre visible, un poco por debajo de la mirada.
+- La portada muestra una galería pública con todos los proyectos.
+- La página de administración usa una sola clave para todo el equipo.
+- El tour está en español e inglés (menú, botones y tarjetas).
+- Funciona en Vision Pro, celular y computador. En celular y computador se arrastra para girar.
+- Panoramas mono o estéreo: se prueban los dos con la misma zona y después se decide.
+- En la administración, los productos se asignan con un botón específico "Agregar producto": se pulsa, se hace clic sobre el producto en el panorama, se llena el formulario y se guarda o cancela. Sin pulsarlo, hacer clic no crea puntos. Un punto existente se puede editar, mover o eliminar.
 
-## Tecnología propuesta (a confirmar)
-- three.js o A-Frame con WebXR (Safari visionOS 2 o superior). Alternativas de visor: Photo Sphere Viewer, Pannellum, Marzipano.
+## Tecnología
+- three.js con WebXR (Safari visionOS 2 o superior).
 - Panorama equirectangular por zona (2:1).
 - Un archivo de configuración por proyecto (JSON): nombre, zonas, imagen de cada una, orden, etiquetas de productos opcionales.
 
 ## Primer paso
-Visor de prueba con UNA zona, modo inmersivo y menú flotante, para ver cómo se siente en el Vision Pro.
+Visor de prueba con UNA zona, modo inmersivo y menú flotante, usando un panorama libre de ejemplo, para ver cómo se siente en el Vision Pro.
 
-## Pendiente de confirmar
-Ver preguntas abiertas en el chat del proyecto (software de render, quién sube imágenes, alcance del editor, etc.).
+## Pendiente
+- Exportar desde Lumion una zona en mono y en estéreo (opción "Stereoscopic", que genera un archivo por ojo). Confirmar versión de Lumion y resolución máxima.
+- Acceso al VPS y subdominio. El modo inmersivo necesita HTTPS.
 
 ## Referencias
 - Referencias de renders con IA y tours: https://claude.ai/artifact/LzQkNCi8JcPk3MmR74KGkZ
